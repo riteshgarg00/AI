@@ -1,0 +1,61 @@
+{
+  "mcpServers": {
+    "tfnr-server": {
+      "command": "python",
+      "args": ["servers/tfnr_mcp_server.py"],
+      "cwd": "/home/rgarg.ctr/MCPClientServer/MCPClientServer",
+      "env": {
+        "PYTHONPATH": "/home/rgarg.ctr/MCPClientServer/MCPClientServer"
+      },
+      "description": "TFNR MCP Server - API request generation and execution",
+      "tools": [
+        "generate_api_request",
+        "execute_api_call"
+      ]
+    },
+    "tfnr-query-server": {
+      "command": "python", 
+      "args": ["servers/query_mcp_server.py"],
+      "cwd": "/home/rgarg.ctr/MCPClientServer/MCPClientServer",
+      "env": {
+        "PYTHONPATH": "/home/rgarg.ctr/MCPClientServer/MCPClientServer"
+      },
+      "description": "Query Server - API discovery, semantic search, and information retrieval",
+      "tools": [
+        "semantic_search",
+        "summarize_query",
+        "read_file",
+        "document_stats",
+        "search_by_filename",
+        "tfnr_api_discover",
+        "tfnr_api_details",
+        "tfnr_api_call",
+        "enhanced_health_check",
+        "server_capabilities"
+      ]
+    },
+    "tfnr-embed-server": {
+      "command": "python",
+      "args": ["servers/embed_mcp_server.py"], 
+      "cwd": "/home/rgarg.ctr/MCPClientServer/MCPClientServer",
+      "env": {
+        "PYTHONPATH": "/home/rgarg.ctr/MCPClientServer/MCPClientServer"
+      },
+      "description": "Document embedding and vector database management",
+      "tools": [
+        "list_documents",
+        "add_file",
+        "remove_file", 
+        "clear_database",
+        "reembed_file"
+      ]
+    }
+  },
+  "settings": {
+    "description": "TFNR MCP Server Configuration - Complete suite of tools matching HTTP server endpoints",
+    "version": "2.0.0",
+    "last_updated": "2024-12-10",
+    "total_servers": 3,
+    "total_tools": 24
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "mcpServers": {
+    "embed-service": {
+      "command": "python",
+      "args": [
+        "/home/rgarg.ctr/MCPClientServer/MCPClientServer/embed_mcp_server.py"
+      ],
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    },
+    "query-service": {
+      "command": "python",
+      "args": [
+        "/home/rgarg.ctr/MCPClientServer/MCPClientServer/query_mcp_server.py"
+      ],
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    },
+    "tfnr-service": {
+      "command": "python",
+      "args": [
+        "/home/rgarg.ctr/MCPClientServer/MCPClientServer/tfnr_mcp_server.py"
+      ],
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    }
+  }
+}

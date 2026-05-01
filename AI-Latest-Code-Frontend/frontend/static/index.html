@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TFNR AI Assistant</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>⚛️ TFNR AI Assistant</h1>
+            <div class="header-controls">
+                <select id="llm-selector" class="llm-dropdown">
+                    <option value="phi3mini">Phi-3 Mini</option>
+                    <option value="groq">Groq</option>
+                    <option value="openai">OpenAI</option>
+                    <option value="claude">Claude</option>
+                    <option value="gemini">Gemini</option>
+                    <option value="copilot">Copilot</option>
+                </select>
+                
+                <!-- New Chat Button -->
+                <button id="new-chat-btn" class="new-chat-button" title="Start a new conversation">
+                    New Chat
+                </button>
+                
+                <button id="tfnr-btn" class="tfnr-button">Login</button>
+                <span id="tfnr-status" class="status-badge">Not Authenticated</span>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Sidebar -->
+            <div class="sidebar">
+                <h3>MCP Tools Enabled</h3>
+                <div id="tools-list" class="tools-container">
+                    <div class="loading">Loading tools...</div>
+                </div>
+            </div>
+
+            <!-- Chat Area -->
+            <div class="chat-container">
+                <div id="chat-messages" class="chat-messages">
+                    <div class="message system">
+                        <div class="message-content">
+                            <strong>TFNR AI Assistant:</strong> Welcome! I'm your AI-powered assistant for Toll-Free Number Registry operations. I can help you with:
+                            <ul>
+                                <li>Semantic search in your documents</li>
+                                <li>Embedding and managing documents</li>
+                                <li>TFNR (Toll-Free Number Registry) operations</li>
+                                <li>MCP Tools Mode for automatic tool calling</li>
+                            </ul>
+                            To use TFNR features and MCP tools, please Login above. Use list_documents tool to see available documents.
+                        </div>
+                    </div>
+                </div>
+                <div class="chat-input-container">
+                    <div class="input-wrapper">
+                        <textarea 
+                            id="chat-input" 
+                            class="chat-input" 
+                            placeholder="Type your message here... (Shift+Enter for new line, Enter to send)"
+                            rows="3"
+                        ></textarea>
+                        <button id="send-btn" class="send-button" title="Send message">
+                            >
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- TFNR Login Modal -->
+    <div id="tfnr-modal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>🔐 TFNR Authentication</h2>
+            <form id="tfnr-form">
+                <div class="form-group">
+                    <label for="username">Username:</label>
+                    <input type="text" id="username" name="username" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+                <button type="submit" class="login-btn">Login</button>
+            </form>
+            <div id="login-message" class="login-message"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

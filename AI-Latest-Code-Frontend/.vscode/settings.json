@@ -1,0 +1,17 @@
+{
+    "mcp.servers": {
+        "tfnr-embed-server": {
+            "command": "/home/rgarg.ctr/MCPClientServer/MCPClientServer/.venv/bin/python",
+            "args": ["servers/embed_mcp_server.py"],
+            "cwd": "/home/rgarg.ctr/MCPClientServer/MCPClientServer",
+            "env": {}
+        },
+        "tfnr-query-server": {
+            "command": "/home/rgarg.ctr/MCPClientServer/MCPClientServer/.venv/bin/python",
+            "args": ["servers/query_mcp_server.py"],
+            "cwd": "/home/rgarg.ctr/MCPClientServer/MCPClientServer",
+            "env": {}
+        }
+    },
+    "copilot-mcp.enabled": true
+}

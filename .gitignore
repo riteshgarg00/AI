@@ -1,0 +1,12 @@
+# Secrets
+AI-Latest-Code-Frontend/config/api_key.env
+
+# Logs
+AI-Latest-Code-Frontend/scripts/logs/
+
+# Local DB
+AI-Latest-Code-Frontend/chromadb/
+
+# OS
+.DS_Store
+Thumbs.db

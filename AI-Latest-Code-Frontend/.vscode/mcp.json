@@ -1,0 +1,28 @@
+{
+  "servers": {
+    "tfnr-enhanced-server": {
+      "command": "/home/rgarg.ctr/MCPClientServer/MCPClientServer/.venv/bin/python",
+      "args": ["tfnr_server_enhanced_mcp.py"],
+      "cwd": "/home/rgarg.ctr/MCPClientServer/MCPClientServer",
+      "env": {
+        "PYTHONPATH": "/home/rgarg.ctr/MCPClientServer/MCPClientServer"
+      }
+    },
+    "tfnr-query-server": {
+      "command": "/home/rgarg.ctr/MCPClientServer/MCPClientServer/.venv/bin/python", 
+      "args": ["query_mcp_server.py"],
+      "cwd": "/home/rgarg.ctr/MCPClientServer/MCPClientServer",
+      "env": {
+        "PYTHONPATH": "/home/rgarg.ctr/MCPClientServer/MCPClientServer"
+      }
+    },
+    "tfnr-embed-server": {
+      "command": "/home/rgarg.ctr/MCPClientServer/MCPClientServer/.venv/bin/python",
+      "args": ["embed_mcp_server.py"],
+      "cwd": "/home/rgarg.ctr/MCPClientServer/MCPClientServer",
+      "env": {
+        "PYTHONPATH": "/home/rgarg.ctr/MCPClientServer/MCPClientServer"
+      }
+    }
+  }
+}
